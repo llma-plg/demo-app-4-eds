@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+main > div,
+main > .section,
+main > .section:first-of-type {
+  margin: 0;
+}
+main > .section > div {
+  max-width: none;
+  padding: 0;
+}
+body {
+  overflow: auto;
+}
+
+main .get-cruise-deals {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 8px;
+  max-width: 780px;
+}
+
+main .get-cruise-deals .deals-wrapper {
+  position: relative;
+}
+
+main .get-cruise-deals .deals-carousel {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 4px;
+}
+
+main .get-cruise-deals .deals-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+main .get-cruise-deals .deal-card {
+  flex: 0 0 220px;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+  box-sizing: border-box;
+}
+
+main .get-cruise-deals .deal-image {
+  position: relative;
+  flex: 6;
+  overflow: hidden;
+}
+
+main .get-cruise-deals .deal-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #e34850;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+main .get-cruise-deals .cta-button {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #b6254f;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+main .get-cruise-deals .cta-button:hover {
+  opacity: 0.9;
+}
+
+main .get-cruise-deals .cta-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+main .get-cruise-deals .deal-info {
+  flex: 4;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+main .get-cruise-deals .deal-info h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+main .get-cruise-deals .deal-description {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.3;
+  opacity: 0.78;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+main .get-cruise-deals .price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+}
+
+main .get-cruise-deals .deal-price {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+main .get-cruise-deals .deal-category {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background: rgba(55,142,240,0.12);
+  color: rgba(55,142,240,1);
+}
+
+main .get-cruise-deals .carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.15s;
+  z-index: 10;
+}
+
+main .get-cruise-deals .carousel-nav:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+main .get-cruise-deals .carousel-nav:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+main .get-cruise-deals .carousel-nav.left {
+  left: 4px;
+}
+
+main .get-cruise-deals .carousel-nav.right {
+  right: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+  main .get-cruise-deals {
+    background: transparent;
+  }
+  main .get-cruise-deals .deal-category {
+    background: rgba(55,142,240,0.2);
+    color: rgba(100,180,255,1);
+  }
+}
+
+body.dark main .get-cruise-deals {
+  background: transparent;
+}
+
+body.dark main .get-cruise-deals .deal-category {
+  background: rgba(55,142,240,0.2);
+  color: rgba(100,180,255,1);
+}
